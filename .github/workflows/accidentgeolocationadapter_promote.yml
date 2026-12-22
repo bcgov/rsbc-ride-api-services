@@ -12,6 +12,8 @@ on:
         required: true
         default: '1.0.0'
 
+permissions: write-all
+
 jobs:
   promote:
     secrets: inherit
