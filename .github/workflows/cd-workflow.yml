@@ -24,6 +24,7 @@ on:
       DOCKER_PASSWORD:
         required: true
 
+permissions: write-all
 jobs:
   trivy-scan:
     uses: ./.github/workflows/trivy-scan-workflow.yml
