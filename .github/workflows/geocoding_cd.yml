@@ -11,6 +11,7 @@ on:
       - rsbc-ride-geocoding-svc/**
       - .github/workflows/geocoding-cd.yml
 
+permissions: write-all
 jobs:
   CD:
     uses: ./.github/workflows/cd-workflow.yml
