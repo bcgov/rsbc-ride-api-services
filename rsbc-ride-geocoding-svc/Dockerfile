@@ -1,4 +1,4 @@
-FROM artifacts.developer.gov.bc.ca/rbe5-images/python:3.9-slim-buster
+FROM artifacts.developer.gov.bc.ca/rbe5-images/python:3.11-slim-bookworm
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 ENVIRONMENT=prod TESTING=0
 EXPOSE 5000
