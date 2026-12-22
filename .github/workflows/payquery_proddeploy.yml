@@ -6,7 +6,9 @@ on:
       - 'main'
     paths:
       - rsbc-ride-payment-query-svc/**
-      
+
+permissions: write-all
+
 jobs:
   run_unit_test:
     name: Run Unit Tests
